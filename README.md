@@ -1,0 +1,2 @@
+# novel-reader-extension
+Reader
